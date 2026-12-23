@@ -129,14 +129,14 @@ máy, giảm trùng địa chỉ và dễ thay đổi cấu hình.
 
 ### 6. Kết quả
 
-![Ảnh](images/image1.png)
+![Ảnh](images/images/image1.png)
 
 *Hình 1. Mô hình lab DHCP*
 
-![Ảnh](images/image2.png)
-![Ảnh](images/image3.png)
+![Ảnh](images/images/image2.png)
+![Ảnh](images/images/image3.png)
 
-![Ảnh](images/image4.png)
+![Ảnh](images/images/image4.png)
 
 Đánh giá: cả hai PC đã được server cấp đúng dải địa chỉ, đạt yêu cầu cấp
 IP tự động qua DHCP Relay.
@@ -271,21 +271,21 @@ mạng, không phải khai báo từng mạng trên Internet.
 
 ### 6. Kết quả
 
-![Ảnh](images/image5.png)
+![Ảnh](images/images/image5.png)
 
 *Hình 2. Sơ đồ lab (vẽ lại từ cấu hình trong file)*
 
-![Ảnh](images/image6.png)
+![Ảnh](images/images/image6.png)
 
-![Ảnh](images/image7.png)
-![Ảnh](images/image8.png)
-![Ảnh](images/image9.png)
+![Ảnh](images/images/image7.png)
+![Ảnh](images/images/image8.png)
+![Ảnh](images/images/image9.png)
 
-![Ảnh](images/image10.png)
+![Ảnh](images/images/image10.png)
 
-![Ảnh](images/image11.png)
-![Ảnh](images/image12.png)
-![Ảnh](images/image13.png)
+![Ảnh](images/images/image11.png)
+![Ảnh](images/images/image12.png)
+![Ảnh](images/images/image13.png)
 
 Đánh giá: phần địa chỉ và định tuyến trên 3 router đã khai báo đủ đường
 đi và đường về. Sau khi tắt DHCP trên router Wi-Fi, PC nhận IP 192.168.0.100, gateway 192.168.0.1 và ping được đến 8.8.8.8.
